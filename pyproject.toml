@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbscalpel"
+version = "1.0.0"
+description = "Rescue oversized Jupyter notebooks with a streaming, byte-preserving output trimmer"
+authors = [{name = "Abdallah Mosulhy"}]
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+keywords = ["ipynb", "jupyter", "notebook", "outputs", "streaming"]
+
+[project.urls]
+Repository = "https://github.com/abdallah-mosulhy/nbscalpel"
+Issues = "https://github.com/abdallah-mosulhy/nbscalpel/issues"
+
+[project.scripts]
+nbscalpel = "nbscalpel:main"
+
+[tool.setuptools]
+py-modules = ["nbscalpel"]
