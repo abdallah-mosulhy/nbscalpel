@@ -1,6 +1,10 @@
-# nbscalpel
+# nbscalpel · Jupyter notebook output cleanup
 
 **A notebook too big to open?** Find the cells that made it huge and save a smaller copy. Give nbscalpel a file size limit and it clears the **fewest eligible cells** needed to fit.
+
+[**Try the browser example ↗**](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#nbscalpel) · [Downloads](https://github.com/abdallah-mosulhy/nbscalpel/releases/latest) · No sign-in
+
+[![900 KB + 200 KB → Recover 800 KB → Clear one output](walkthrough.gif)](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#nbscalpel)
 
 Python 3.10+ · Standard library only · Offline · [العربية](README_AR.md)
 
@@ -70,3 +74,8 @@ For a stress test, use `python make_demo.py big.ipynb --mib 1024` with at least 
 Bug reports with tiny synthetic examples are welcome. Please leave private notebooks out of public issues.
 
 [MIT License](LICENSE)
+
+## Related tools
+
+- [Parquet Heads](https://github.com/abdallah-mosulhy/parquet-heads) — See which columns disappear when the first input file changes.
+- [CSV Witness](https://github.com/abdallah-mosulhy/duckdb-csv-witness) — See which records DuckDB skipped and which values changed.
